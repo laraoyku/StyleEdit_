@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>StyleEdit_</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<header><div>Style<i>Edit_</i></div><nav><button onclick="switchTab('shop')">Shop</button><button id="saved" onclick="switchTab('saved')">Saved</button><button id="bag" onclick="openBag()">Bag</button></nav></header>
+<main>
+<form id="filters">
+<label>Style<select name="style"></select></label>
+<label>Colour<select name="colour"></select></label>
+<label>Category<select name="category"></select></label>
+<label>Budget (€)<input type="number" min="0" required name="budget"></label>
+<label><input name="deals" type="checkbox"> Sale only</label>
+<button class="solid">Update picks</button>
+</form>
+<div id="balance"></div>
+<div class="row"><h1 id="heading">Picked for you</h1><button onclick="openHistory()">Recently viewed</button></div>
+<p id="info"></p>
+<section id="grid">Loading pieces…</section>
+<button id="more" hidden onclick="showAll = !showAll; render()">Show all</button>
+</main>
+<dialog id="panel"></dialog>
+<script src="/static/shop.js"></script>
+</html>

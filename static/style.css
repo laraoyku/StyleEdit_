@@ -1,0 +1,36 @@
+*{box-sizing:border-box}
+body{margin:auto;max-width:1450px;padding:0 5% 60px;background:#fbf9f6;color:#302526;font:15px/1.5 Arial,sans-serif}
+header,.row,form,nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:24px 0;border-bottom:1px solid #d8cec7;font:46px Georgia;letter-spacing:-2px}
+i,a,small:last-child,button:hover{color:#812945}
+button,select,input{font:14px Arial;color:inherit;cursor:pointer;background:none;border:0;padding:8px 0}
+button:hover{text-decoration:underline}
+nav{gap:26px}
+form{padding:24px 0;align-items:end;flex-wrap:wrap}
+label{font-size:13px;font-weight:bold}
+form label:has(select),form label:has(input[type=number]){flex:1}
+select,input:not([type=checkbox]){display:block;width:100%;min-width:110px;border:1px solid #cbbfb6;border-radius:4px;padding:11px;margin-top:5px;background:white}
+input[type=checkbox]{accent-color:#73223d;margin:13px 5px}
+.solid,#balance{background:#66203a;color:white;padding:12px 20px;border-radius:4px}
+.solid:hover{background:#842e4b;color:white}
+button:disabled{opacity:.5}
+#balance{background:#ede5dc;color:#542537;font-weight:bold}
+h1,h2,.name{font:normal 36px Georgia;margin:22px 0 0}
+h2{font-size:24px;margin:12px 0}
+#info,small,s{color:#756663}
+#info{margin:4px 0 20px;font-size:13px}
+#grid{display:grid;grid-template-columns:repeat(4,1fr);gap:35px 20px}
+article{min-width:0;display:flex;flex-direction:column}
+.photo{position:relative;background:#efeae5;display:block;width:100%;aspect-ratio:4/5;padding:0;overflow:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+.photo b{position:absolute;top:10px;left:10px;background:white;color:#742644;padding:5px 9px}
+.name{text-align:left;font-size:19px;margin:0 auto auto 0}
+article .row{margin-top:10px;flex-wrap:wrap;gap:5px}
+article .row:last-child{border-top:1px solid #e3dad3;padding-top:10px}
+dialog{border:none;background:#fbf9f6;color:inherit;width:min(440px,94vw);padding:22px}
+dialog::backdrop{background:#21131888}
+dialog img{max-height:48vh;object-fit:contain}
+dialog button{color:#742644}
+@media(max-width:980px){#grid{grid-template-columns:repeat(3,1fr)}}
+@media(max-width:740px){#grid{grid-template-columns:repeat(2,1fr);gap:25px 12px}header{font-size:32px;flex-wrap:wrap}nav{gap:12px}h1{font-size:26px}.solid{padding:10px}.name{font-size:17px}form label{min-width:45%}}
+#more{margin:24px auto;text-decoration:underline;color:#66203a}#more:not([hidden]){display:block}
